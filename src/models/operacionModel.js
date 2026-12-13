@@ -12,6 +12,8 @@ const operacionSchema = new mongoose.Schema({
   quiebreTendenciaEntrada: { type: Boolean, required: true },
   timeframeImbalanceEntrada: { type: mongoose.Schema.Types.ObjectId, ref: 'Timeframe', required: true },
   descripcion: { type: String, trim: true },
+  numeroImbalances: { type: Number, enum: [1, 2, 3, 4, 5], default: null },
+  imbalanceOperado: { type: Number, enum: [1, 2, 3, 4, 5], default: null },
   pipsStopLoss: { type: Number, required: true },
   pipsProfit: { type: Number, required: true },
   riesgoPorcentaje: { type: Number, required: true },
